@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: wissalkhouja990/travelo-frontend:51ba25fae91cbd073b809a2b677b3c480555fd5b
+          image: wissalkhouja990/travelo-frontend:20c3126e
           ports:
             - containerPort: 80
