@@ -19,7 +19,7 @@ spec:
           command: ["sh", "-c", "until nc -z travelo-database 3306; do echo waiting for db; sleep 3; done"]
       containers:
         - name: backend
-          image: wissalkhouja990/travelo-backend:766f6021383f31dc5f3f4aabd2248801763dedd5
+          image: wissalkhouja990/travelo-backend:09da07b1
           ports:
             - containerPort: 8080
           env:
